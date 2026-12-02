@@ -126703,7 +126703,7 @@ function uploadArtifact(name, files, rootDirectory, options) {
             workflowRunBackendId: backendIds.workflowRunBackendId,
             workflowJobRunBackendId: backendIds.workflowJobRunBackendId,
             name,
-            mimeType: StringValue.create({ value: contentType }),
+            // mime_type omitted: Forgejo's artifact service (v4 protocol) refuses unknown fields
             version: 7
         };
         // if there is a retention period, add it to the request
